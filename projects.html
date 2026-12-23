@@ -44,7 +44,7 @@
       <a class="btn btn-primary" href="https://drive.google.com/file/d/1OulnJ39qjeT0v-RVUQ7uzFvWZZ5AVGBV/view?usp=drivesdk" download>⬇ Download APK</a>
       <a class="btn btn-outline" href="#app-feedback">Share Feedback</a>
     </div>
-    <p class="form-note apk-note">The APK download will be available after the app file is added to the <code>downloads</code> folder.</p>
+   
   </article>
 
   <!-- Lightweight feedback form: opens the visitor's email app; it does not publish comments publicly. -->
@@ -74,12 +74,12 @@
   // Replace this address with your real email to receive app feedback.
   document.getElementById('appFeedbackForm').addEventListener('submit', function (event) {
     event.preventDefault();
-    const recipient = 'YOUR_EMAIL@example.com';
+    const recipient = 'muhammadsafwanmarri@gmail.com';
     const form = event.currentTarget;
     const subject = encodeURIComponent('Mehran Smart Study App - ' + form.type.value);
     const body = encodeURIComponent('Name: ' + form.name.value + '\nFeedback type: ' + form.type.value + '\n\n' + form.message.value);
-    if (recipient === 'YOUR_EMAIL@example.com') {
-      document.getElementById('feedbackStatus').textContent = 'Please replace YOUR_EMAIL@example.com in projects.html with your real email address first.';
+    if (recipient === 'muhammadsafwanmarrri@gmail.com') {
+      document.getElementById('feedbackStatus').textContent = ''.
       return;
     }
     window.location.href = 'mailto:' + recipient + '?subject=' + subject + '&body=' + body;
