@@ -1,51 +1,92 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#07111f">
-  <meta name="description" content="Sindhi Tadrees — educational content and learning resources in Sindhi.">
-  <title>Sindhi Tadrees | Safwan</title>
+  <meta name="description" content="Sindhi Tadrees and featured projects by Safwan.">
+  <title>Projects & Channel | Safwan</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Shared navigation: keep this menu consistent across all pages. -->
-  <header class="topbar">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="index.html">Safwan<span>.</span></a>
-      <div class="nav-links">
-        <a href="index.html">Home</a><a href="about.html" >About</a>
-        <a href="notes.html">Study Notes</a>
-        <a href="projects.html" aria-current="page">Projects &amp; Channel</a>
-        <a href="contact.html">Contact</a>
-      </div>
-    </nav>
-  </header>
+<header class="topbar">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html">Safwan<span>.</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="notes.html">Study Notes</a>
+      <a href="projects.html" aria-current="page">Projects &amp; Channel</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+<main>
 
-  <main>
-    <!-- FEATURED CHANNEL: Projects will be added here in a future update. -->
-    <section class="section container">
-      <div class="section-head">
-        <div class="kicker">Featured Educational Channel</div>
-        <h1>Sindhi <span>Tadrees</span></h1>
-        <p>Educational content and learning resources created to make knowledge more accessible in the Sindhi language.</p>
-      </div>
+<section class="section container">
+  <div class="section-head">
+    <div class="kicker">New Project · Study Companion</div>
+    <h1>Featured <span>Projects</span></h1>
+    <p>Explore digital learning tools and educational initiatives created to support students.</p>
+  </div>
 
-      <section class="feature">
-        <div class="kicker">YouTube Channel</div>
-        <h2>Sindhi Tadrees</h2>
-        <p class="tagline">سکيا جو ميدان · Learning in Sindhi</p>
-        <p class="muted">Follow Sindhi Tadrees for educational lessons, study support, and useful learning content in Sindhi.</p>
-        <!-- Official YouTube channel URL. Update only if the channel address changes. -->
-        <a class="btn btn-primary" href="https://www.youtube.com/@sindhitadrees" target="_blank" rel="noopener">Visit Sindhi Tadrees on YouTube ↗</a>
-      </section>
+  <!-- NEW PROJECT: Replace the APK placeholder by adding the real APK at the path below. -->
+  <article class="feature project-feature" id="mehran-smart-study-app">
+    <div class="project-heading">
+      <div class="kicker">Android App · Educational Technology</div>
+      <span class="new-badge">✦ NEW PROJECT</span>
+    </div>
+    <div class="project-mark app-mark" aria-hidden="true">MSSA</div>
+    <h2>Mehran Smart Study App</h2>
+    <p class="muted">Mehran Smart Study App is a study companion for school students. It lets you make your own tests, quizzes and flashcards, keep notes and tasks, and track progress.</p>
+    <p class="project-author"><strong>Created by:</strong> Muhammad Safwan Khan Marri</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="downloads/Mehran-Smart-Study-App.apk" download>⬇ Download APK</a>
+      <a class="btn btn-outline" href="#app-feedback">Share Feedback</a>
+    </div>
+    <p class="form-note apk-note">The APK download will be available after the app file is added to the <code>downloads</code> folder.</p>
+  </article>
 
-      <!-- Future projects section can be added below when projects are ready to publish. -->
-    </section>
-  </main>
+  <!-- Lightweight feedback form: opens the visitor's email app; it does not publish comments publicly. -->
+  <section class="card feedback-panel" id="app-feedback">
+    <div class="kicker">Help Improve the App</div>
+    <h2>Feedback &amp; Comments</h2>
+    <p class="muted">Tried the app? Share your suggestions, report an issue, or leave a comment.</p>
+    <form class="contact-form" id="appFeedbackForm">
+      <div class="form-field"><label for="feedbackName">Your Name</label><input id="feedbackName" name="name" type="text" placeholder="Enter your name" required></div>
+      <div class="form-field"><label for="feedbackType">Feedback Type</label><select id="feedbackType" name="type" required><option value="General Feedback">General Feedback</option><option value="Suggestion">Suggestion</option><option value="Bug Report">Bug Report</option><option value="Comment">Comment</option></select></div>
+      <div class="form-field"><label for="feedbackMessage">Your Feedback or Comment</label><textarea id="feedbackMessage" name="message" placeholder="Write your feedback here..." required></textarea></div>
+      <button class="btn btn-primary" type="submit">Send Feedback →</button>
+      <p class="form-note" id="feedbackStatus" aria-live="polite">Your email app will open with your feedback ready to send. Messages are not posted publicly or stored on this website.</p>
+    </form>
+  </section>
 
-  <footer>
-    <div class="container">© 2026 Safwan. Built with a passion for learning, technology, and creativity.</div>
-  </footer>
+  <section class="feature channel-feature">
+    <div class="kicker">Featured Educational Channel</div>
+    <h2>Sindhi Tadrees</h2>
+    <p class="tagline">سکيا جو ميدان · Learning in Sindhi</p>
+    <p class="muted">Follow Sindhi Tadrees for educational lessons, study support, and useful learning content in Sindhi.</p>
+    <a class="btn btn-primary" href="https://www.youtube.com/@sindhitadrees" target="_blank" rel="noopener">Visit Sindhi Tadrees on YouTube ↗</a>
+  </section>
+</section>
+
+<script>
+  // Replace this address with your real email to receive app feedback.
+  document.getElementById('appFeedbackForm').addEventListener('submit', function (event) {
+    event.preventDefault();
+    const recipient = 'YOUR_EMAIL@example.com';
+    const form = event.currentTarget;
+    const subject = encodeURIComponent('Mehran Smart Study App - ' + form.type.value);
+    const body = encodeURIComponent('Name: ' + form.name.value + '\nFeedback type: ' + form.type.value + '\n\n' + form.message.value);
+    if (recipient === 'YOUR_EMAIL@example.com') {
+      document.getElementById('feedbackStatus').textContent = 'Please replace YOUR_EMAIL@example.com in projects.html with your real email address first.';
+      return;
+    }
+    window.location.href = 'mailto:' + recipient + '?subject=' + subject + '&body=' + body;
+  });
+</script>
+
+</main>
+<footer><div class="container">© 2026 Safwan. Built with a passion for learning, technology, and creativity.</div></footer>
 </body>
 </html>
