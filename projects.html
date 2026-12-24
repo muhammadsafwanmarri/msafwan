@@ -36,15 +36,19 @@
       <div class="kicker">Android App · Educational Technology</div>
       <span class="new-badge">✦ NEW PROJECT</span>
     </div>
-    <div class="project-mark app-mark" aria-hidden="true">MSSA</div>
+    <div class="project-mark app-mark" aria-label="Mehran Smart Study App logo">
+      <img src="images/mehran-smart-study-logo.png"
+           alt="Mehran Smart Study App logo"
+           style="display:block;width:112px;height:112px;object-fit:contain;border-radius:24px;margin:0 auto;">
+    </div>
     <h2>Mehran Smart Study App</h2>
     <p class="muted">Mehran Smart Study App is a study companion for school students. It lets you make your own tests, quizzes and flashcards, keep notes and tasks, and track progress.</p>
     <p class="project-author"><strong>Created by:</strong> Muhammad Safwan Khan Marri</p>
     <div class="actions">
-      <a class="btn btn-primary" href="https://drive.google.com/file/d/1OulnJ39qjeT0v-RVUQ7uzFvWZZ5AVGBV/view?usp=drivesdk" download>⬇ Download APK</a>
+      <a class="btn btn-primary" href="downloads/Mehran-Smart-Study-App.apk" download>⬇ Download APK</a>
       <a class="btn btn-outline" href="#app-feedback">Share Feedback</a>
     </div>
-   
+    <p class="form-note apk-note">The APK download will be available after the app file is added to the <code>downloads</code> folder.</p>
   </article>
 
   <!-- Lightweight feedback form: opens the visitor's email app; it does not publish comments publicly. -->
@@ -74,12 +78,12 @@
   // Replace this address with your real email to receive app feedback.
   document.getElementById('appFeedbackForm').addEventListener('submit', function (event) {
     event.preventDefault();
-    const recipient = 'muhammadsafwanmarri@gmail.com';
+    const recipient = 'YOUR_EMAIL@example.com';
     const form = event.currentTarget;
     const subject = encodeURIComponent('Mehran Smart Study App - ' + form.type.value);
     const body = encodeURIComponent('Name: ' + form.name.value + '\nFeedback type: ' + form.type.value + '\n\n' + form.message.value);
-    if (recipient === 'muhammadsafwanmarrri@gmail.com') {
-      document.getElementById('feedbackStatus').textContent = ''.
+    if (recipient === 'YOUR_EMAIL@example.com') {
+      document.getElementById('feedbackStatus').textContent = 'Please replace YOUR_EMAIL@example.com in projects.html with your real email address first.';
       return;
     }
     window.location.href = 'mailto:' + recipient + '?subject=' + subject + '&body=' + body;
